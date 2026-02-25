@@ -1,0 +1,9 @@
+export const ERR_DEPOSIT_AMOUNT = 'Deposit amount must be a positive number.';
+export const ERR_WITHDRAW_AMOUNT = 'Withdrawal amount must be a positive number.';
+export const ERR_INSUFFICIENT_CASH = 'Insufficient cash to withdraw.';
+export const ERR_BUY_QUANTITY = 'Quantity must be a positive number.';
+export const ERR_BUY_PRICE = 'Price must be a positive number.';
+export const ERR_BUY_INSUFFICIENT_FUNDS = 'Insufficient funds to buy asset.';
+export const ERR_SELL_QUANTITY = 'Quantity must be a positive number.';
+export const ERR_SELL_PRICE = 'Price must be a positive number.';
+export const ERR_SELL_UNITS = 'Not enough units to sell.';
