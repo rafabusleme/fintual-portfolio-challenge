@@ -42,7 +42,7 @@ npm ci
 │   │   ├── asset/
 │   │   ├── cash/
 │   │   ├── portfolio/
-│   │   ├── portfolio-console/     
+│   │   ├── portfolio-console/
 │   │   └── stock/
 │   ├── enums/
 │   ├── services/
@@ -63,12 +63,6 @@ Run the app (CLI):
 
 ```bash
 npm start
-```
-
-Run with real Finnhub prices:
-
-```bash
-FINNHUB_API_KEY=your_key_here npm start -- --price-provider=finnhub
 ```
 
 Run tests:
@@ -115,25 +109,6 @@ After starting with `npm start`, you can use:
 - `exit` exit program
 
 CLI prompt: `PORTFOLIO>`.
-
-## Price Provider Selection
-
-- Default provider is `mock` (uses in-memory default prices).
-- Select provider inline at startup with `--price-provider=mock|finnhub`.
-- `finnhub` requires `FINNHUB_API_KEY`.
-- Runtime config is centralized in `src/services/config/config-service.ts`.
-- Optional Finnhub env overrides:
-  - `FINNHUB_TIMEOUT_MS` (default: `5000`)
-  - `FINNHUB_BASE_URL` (default: `https://finnhub.io`)
-
-Expected startup/runtime errors:
-
-- Invalid provider flag value:
-  `Invalid price provider "<value>". Use --price-provider=mock or --price-provider=finnhub.`
-- Missing Finnhub key:
-  `FINNHUB_API_KEY is required when using --price-provider=finnhub.`
-- Missing/invalid symbol price:
-  `Missing price for symbol <SYMBOL>`
 
 ## Testing and Quality
 
