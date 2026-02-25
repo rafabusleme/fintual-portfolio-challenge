@@ -1,0 +1,1 @@
+export FINNHUB_CREDENTIALS='{"apiKey":"<insert-api-key>","baseUrl":"https://finnhub.io/api/v1"}'

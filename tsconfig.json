@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "commonjs",
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "outDir": "dist",
+    "types": ["node", "jest"],
+    "baseUrl": ".",
+    "paths": {
+      "@domain/*": ["src/*"]
+    }
+  },
+  "include": ["src", "tests"]
+}
