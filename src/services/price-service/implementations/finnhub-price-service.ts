@@ -16,6 +16,10 @@ const DEFAULT_TIMEOUT_MS = 5000;
 const DEFAULT_BASE_URL = 'https://finnhub.io';
 const FINNHUB_API_KEY_HEADER = 'X-Finnhub-Token';
 
+/*
+(rafabusleme): This implementation does't work yet but I uploaded it to show how can be several implementations of the PriceService interface. 
+The idea is to have a FinnhubPriceService that fetches prices from the finnhub API and a MockPriceService that returns hardcoded prices for testing and development purposes without hitting the real API.
+*/
 export class FinnhubPriceService implements PriceService {
   private readonly apiKey: string;
   private readonly timeoutMs: number;
